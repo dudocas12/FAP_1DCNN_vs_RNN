@@ -1,4 +1,4 @@
-# 1D-CNN vs LSTM/GRU on Time Series
+# 1D-CNN vs LSTM/GRU on Time Series DataSet
 ## Introduction: 
 
 This project goal is to compare a 1D-CNN to a RNN model and how they perform on the ECG5000 dataset.
@@ -23,4 +23,5 @@ The natural reading of this project follows the following structure:
 
 
 ## How to get the necessary libraries:
+
 * pip install -r "requirements.
